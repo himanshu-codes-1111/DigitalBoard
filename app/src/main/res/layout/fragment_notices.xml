@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imgLogout"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:src="@drawable/logout"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="22dp"
+        android:layout_marginStart="10dp"
+        android:contentDescription="Logout"/>
+
+    <TextView
+        android:id="@+id/noticeHeading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notices"
+        android:textSize="22sp"
+        android:fontFamily="sans-serif-condensed"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20sp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerNotices"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/noticeHeading"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="10dp"
+        android:layout_centerHorizontal="true" />
+
+    <TextView
+        android:id="@+id/txtNoNotices"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No Notices to See"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/darker_gray"
+        android:visibility="gone"
+        android:layout_centerInParent="true"
+        android:fontFamily="sans-serif-condensed"/>
+</RelativeLayout>

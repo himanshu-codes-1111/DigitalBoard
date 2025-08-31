@@ -1,0 +1,22 @@
+package com.example.digitalboard;
+
+import android.util.Patterns;
+
+public class ValidationHelper {
+
+    public static boolean isValidEmail(String email) {
+        return email != null && Patterns.EMAIL_ADDRESS.matcher(email).matches();
+    }
+
+    public static boolean isValidPassword(String password) {
+        return password != null && password.length() >= 6;
+    }
+
+    public static boolean isValidName(String name) {
+        return name != null && name.matches("^[a-zA-Z\\s]+$");
+    }
+
+    public static boolean isValidDepartment(String department) {
+        return department.equals("Computer") || department.equals("IT") || department.equals("Civil");
+    }
+}
